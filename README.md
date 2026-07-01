@@ -1,4 +1,4 @@
-Este repositório contém meus primeiros passos aprendendo HTML.
+Este repositório contém meus passos aprendendo HTML.
 
 **O que estou aprendendo:**
 
