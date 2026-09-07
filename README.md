@@ -1,5 +1,7 @@
 Este repositório contém meus primeiros passos aprendendo HTML, CSS e JavaScript.
 
+Este repositório contém meus passos aprendendo HTML.
+
 **O que estou aprendendo:**
 
 * Estrutura básica HTML
